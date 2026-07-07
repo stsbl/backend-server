@@ -1,0 +1,8 @@
+iserv_dropbear_virtual_group_add_user stsbl-backend-server-users stsbl-felix.jacobi
+iserv_dropbear_virtual_group_add_user stsbl-backend-server-users iserv-felix.jacobi
+
+iserv_dropbear_policy_add_requester_virtual_group stsbl-backend-server stsbl-backend-server-users
+iserv_dropbear_policy_add_confirmer_virtual_group stsbl-backend-server stsbl-backend-server-users
+iserv_dropbear_policy_allow_manual_confirmation stsbl-backend-server
+iserv_dropbear_policy_allow_duo_push_confirmation stsbl-backend-server
+iserv_dropbear_policy_set_duo_profile stsbl-backend-server stsbl
